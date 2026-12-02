@@ -71,4 +71,4 @@ O código-fonte e os detalhes internos de implementação não estão disponibil
 
 ---
 
-  Desenvolvido com dedicação   
+\<p align="center">   Desenvolvido com dedicação 💙   \<br>   \<strong>FiNalu — Finanças com consciência.\</strong> \</p>
