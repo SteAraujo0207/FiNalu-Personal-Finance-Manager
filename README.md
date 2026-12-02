@@ -29,24 +29,6 @@ O projeto foi concebido e desenvolvido de forma independente, abrangendo desde a
 | Backup criptografado | Backup e restauração de dados                      |
 | PWA                  | Experiência instalável em dispositivos compatíveis |
 
-## ✦ Interface do aplicativo
-
-\<p align="center">
-&#x20; \<img src="assets/dashboard.png" width="750" alt="Dashboard do FiNalu">
-\</p>
-
-\<p align="center">
-&#x20; \<em>Painel principal do FiNalu.\</em>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="assets/gastos-fixos.png" width="380" alt="Gestão de gastos fixos">
-&#x20; \<img src="assets/painel-dividas.png" width="380" alt="Painel de dívidas">
-\</p>
-
-\<p align="center">
-&#x20; \<img src="assets/mobile-preview\.png" width="250" alt="FiNalu em dispositivo móvel">
-\</p>
 
 ## ✦ Tecnologias e desenvolvimento
 
@@ -89,4 +71,4 @@ O código-fonte e os detalhes internos de implementação não estão disponibil
 
 ---
 
-\<p align="center">   Desenvolvido com dedicação 💙   \<br>   \<strong>FiNalu — Finanças com consciência.\</strong> \</p>
+  Desenvolvido com dedicação   
