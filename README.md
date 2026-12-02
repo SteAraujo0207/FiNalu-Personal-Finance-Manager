@@ -1,10 +1,8 @@
 # FiNalu — Personal Finance Manager
 
-\<p align="center">   \<strong>Organização financeira com consciência.\</strong> \</p>
+Organização financeira com consciência.
 
-\<p align="center">   Uma aplicação pessoal desenvolvida para simplificar o controle financeiro, organizar despesas e receitas e auxiliar no planejamento financeiro. \</p>
-
-\<p align="center">   \<img src="assets/capa.png" width="850" alt="FiNalu - Personal Finance Manager"> \</p>
+Uma aplicação pessoal desenvolvida para simplificar o controle financeiro, organizar despesas e receitas e auxiliar no planejamento financeiro.
 
 ---
 
